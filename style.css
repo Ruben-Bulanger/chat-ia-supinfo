@@ -1,0 +1,286 @@
+html {
+box-sizing: border-box;
+}
+*,
+*:before,
+*:after {
+box-sizing: inherit;
+}
+body {
+font-family: Arial, sans-serif;
+}
+
+body {
+font-family: Arial, sans-serif;
+background-color: var(--bg-color-page);
+color: var(--text-color-main); 
+margin: 0;
+padding: 0;
+line-height: 1.6;
+}
+
+
+.chat-container {
+width: 80%;
+max-width: 700px;
+margin: 30px auto;
+background-color: #275EF5;
+padding: 20px;
+border: 1px solid var(--text-color-main);
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+border-radius: 8px;
+}
+
+
+#chat-form {
+display: flex;
+margin-top: 20px;
+}
+
+
+#user-input {
+background-color:var(--bg-color-page);
+color: #275EF5;
+flex-grow: 1;
+padding: 10px;
+border: 1px solid #275EF5;
+border-radius: 50px;
+margin-right: 10px;
+font-size: 16px;
+}
+
+
+.bouton {
+background-color: var(--bg-color-page);
+color: #275EF5;
+border: none;
+padding: 10px 15px;
+border-radius: 4px;
+cursor: pointer;
+font-size: 16px;
+transition: background-color 0.5s ease-out;
+}
+
+
+.bouton:hover {
+background-color: var(--text-color-main); /* Un bleu plus foncé au survol */
+}
+
+
+#chat-messages {
+padding: 10px;
+height: 200px;
+overflow-y: auto;   
+margin-bottom: 15px; 
+
+}
+
+
+
+.message {
+padding: 12px 18px;
+margin-bottom: 10px;
+border-radius: 18px;
+max-width: 75%;
+line-height: 1.5;
+font-size: 15px;
+clear: both;
+}
+
+
+.message p {
+margin: 0;
+}
+
+
+.user-message {
+background-color:var(--bg-color-page);
+color: #275EF5;
+margin-left: auto;
+margin-right: 0;
+border-bottom-right-radius: 5px;
+}
+
+
+.assistant-message {
+background-color:var(--bg-color-page);
+color:#275EF5;
+margin-right: auto;
+margin-left: 0;
+border-bottom-left-radius: 5px;
+}
+
+
+#user-input::placeholder {
+color: #275EF5;
+}
+
+
+.bouton:active {
+transform: scale(0.98);
+}
+
+
+.header {
+display: flex;
+justify-content: space-between;    
+margin-left: 290px;
+margin-right: 290px;
+padding: 10px;
+border-radius: 5px;
+}
+
+
+@media (max-width: 900px) {
+h1 {
+font-size: 28px;
+}
+
+
+.header {
+display: flex;
+justify-content: space-between;    
+margin-left: 40px;
+margin-right: 40px;
+padding: 10px;
+border-radius: 5px;
+}
+
+
+.chat-container {
+width: 95%;
+margin: 20px auto;
+margin-top: 85%;
+padding: 10px;
+}
+
+
+.message {
+max-width: 85%;
+padding: 10px 15px;
+font-size: 14px;
+}
+
+
+#user-input,
+#bouton {
+padding: 10px 12px;
+font-size: 15px;
+margin-bottom: 10px;
+}
+}
+
+
+.message {
+ animation: fadeInFromBottom 0.4s ease-out forwards;
+}
+
+
+#chat-messages::-webkit-scrollbar {
+width: 10px;
+}
+
+
+#chat-messages::-webkit-scrollbar-track {
+background: var(--bg-color-page,);
+border-radius: 10px;
+}
+
+
+#chat-messages::-webkit-scrollbar-thumb {
+background: #275EF5;
+border-radius: 10px;
+border: 2px solid var(--bg-color-page);
+}
+
+
+.reset-button {
+background-color: #275EF5;
+color: var(--bg-color-page);
+border: none;
+padding: 10px 15px;
+border-radius: 4px;
+cursor: pointer;
+font-size: 20px;
+}
+
+
+.loader-hidden {
+display: none !important;
+}
+
+#loader {
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 5px 0;
+color: var(--loader-text-color, var(--bg-color-page));
+font-style: italic;
+font-size: 14px;
+margin-top: 1px;
+}
+
+.spinner {
+width: 24px;
+height: 24px;
+border: 3px solid rgba(0, 0, 0, 0.1);
+border-left-color: var(--spinner-active-color, var(--bg-color-page));
+border-radius: 50%;
+animation: spinAnimation 0.8s linear infinite;
+margin-right: 10px;
+}
+
+@keyframes spinAnimation {
+0% {
+transform: rotate(0deg);
+}
+100% {
+transform: rotate(360deg);
+}
+}
+
+
+
+:root {
+--bg-color-page: #000000;
+--text-color-main: #ffffff;
+}
+
+html[data-theme="light"] {
+--bg-color-page: #ffffff;
+--text-color-main: #000000;
+}
+
+html {
+box-sizing: border-box;
+}
+*,
+*:before,
+*:after {
+box-sizing: inherit;
+}
+
+
+.footer-button {
+    background-color: #275EF5;
+    color: var(--text-color-main);
+    border-radius: 10px;
+    padding: 5px 10px;
+    font-size: 15px;
+    border: 1px solid var(--text-color-main);
+}
+
+.footer-button:hover {
+    background-color: var(--text-color-main);
+    color: #275EF5;;
+}
+
+
+.logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-left: 20px;
+    padding: 1px;
+}
